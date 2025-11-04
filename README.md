@@ -9,7 +9,7 @@
 
 - 👯 I’m looking to collaborate on **DevOps**
 
-- 👨‍💻 All of my projects are available at [https://william-gray-portfolio.netlify.app/](https://william-gray-portfolio.netlify.app/)
+- 👨‍💻 Some of my projects are available at [https://william-gray-portfolio.netlify.app/](https://william-gray-portfolio.netlify.app/)
 
 - 📫 How to reach me **graywilliamwiltino@gmail.com**
 - ### ✍️ Random Dev Quote
